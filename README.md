@@ -2,7 +2,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Mouhamed+%F0%9F%91%8B;IT+student+%40+ISETKL;Exploring+Machine+Learning+%26+Deep+Learning;Collecting+certifications+one+by+one" width="100%" alt="Animated introduction with rotating messages" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Mouhamed+%F0%9F%91%8B;IT+student+%26+developer+%40+ISETKL;Building+Python+%26+Web+projects;Certified+in+Generative+AI+%26+ML" width="100%" alt="Animated introduction with rotating messages" />
 
 <br/>
 
@@ -26,22 +26,23 @@ const me = {
   name: "Mouhamed Ghaith Boukadida",
   github: "@shadow-tn",
   aka: "shadow",
-  role: "First-year IT student @ ISETKL",
+  role: "IT student & developer @ ISETKL",
+  location: "Tunisia",
   currently: "Exploring machine learning & deep learning",
   interests: [
     "Machine Learning",
     "Deep Learning",
-    "Web Development",
-    "Certifications"
+    "Generative AI",
+    "Web Development"
   ],
-  languages: ["C", "HTML", "CSS", "JavaScript", "Python"],
+  languages: ["Python", "C", "PHP", "HTML", "CSS", "JavaScript"],
   goal: "Earn as many certifications as possible"
 };
 ```
 
-<em>I'm an IT student who loves building things with code. I work with C, web technologies and Python, and I'm diving into machine learning and deep learning. Alongside my studies, I'm collecting as many certifications as I can.</em>
+<em>Small developer with big dreams. I build Python and web projects, I'm certified in Generative AI and ML, and I'm now going deeper into machine learning and deep learning while collecting as many certifications as I can.</em>
 
-> learning in public, one certificate at a time.
+> learning in public, one project at a time.
 
 ---
 
@@ -49,15 +50,16 @@ const me = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,html,css,js,py,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=py,c,php,html,css,js,git,github,vscode&perline=9&theme=dark" alt="Development tools" />
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/Python-A66CCD?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/C-07050C?style=flat-square&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/PHP-C59BFF?style=flat-square&logo=php&logoColor=07050C" alt="PHP" />
 <img src="https://img.shields.io/badge/HTML-A66CCD?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-C59BFF?style=flat-square&logo=css&logoColor=07050C" alt="CSS" />
 <img src="https://img.shields.io/badge/JavaScript-07050C?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-A66CCD?style=flat-square&logo=python&logoColor=white" alt="Python" />
 
 <br/><br/>
 
@@ -72,53 +74,46 @@ const me = {
 
 ## 03. things i've built
 
-<!-- TODO: replace the names, descriptions and links with your real repositories -->
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### project-one
+### building-minesweeper-bot
 
-A short description of what it does and the tech behind it.
+A Python bot that tries to play and solve Google's Minesweeper on its own.
 
-<a href="https://github.com/shadow-tn/project-one">
+<img src="https://img.shields.io/badge/Python-A66CCD?style=flat-square&logo=python&logoColor=white" alt="Python" />
+
+<a href="https://github.com/shadow-tn/building-minesweeper-bot">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### project-two
+### wardle_in_python
 
-A short description of what it does and the tech behind it.
+A simple Wordle-style word game written in Python, built in about an hour.
 
-<a href="https://github.com/shadow-tn/project-two">
+<img src="https://img.shields.io/badge/Python-A66CCD?style=flat-square&logo=python&logoColor=white" alt="Python" />
+
+<a href="https://github.com/shadow-tn/wardle_in_python">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### project-three
+### devloppment-web-project
 
-A short description of what it does and the tech behind it.
+The code and files for my web development project, built with JavaScript.
 
-<a href="https://github.com/shadow-tn/project-three">
+<img src="https://img.shields.io/badge/JavaScript-07050C?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+
+<a href="https://github.com/shadow-tn/devloppment-web-project">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### project-four
-
-A short description of what it does and the tech behind it.
-
-<a href="https://github.com/shadow-tn/project-four">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -142,7 +137,7 @@ A short description of what it does and the tech behind it.
 
 ### MACHINE LEARNING & DEEP LEARNING
 
-<em>Studying the fundamentals first (Python, data, models), then building small projects to practice what I learn.</em>
+<em>Building on my Generative AI and ML certification: studying the fundamentals (Python, data, models), then practicing with small projects.</em>
 
 <img src="https://img.shields.io/badge/STATUS-LEARNING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Learning" />
 
@@ -152,13 +147,12 @@ A short description of what it does and the tech behind it.
 
 ## 05. certifications
 
-<!-- TODO: add each certification you earn as a new row -->
+<!-- TODO: put the real issuer name, and add one row per new certification -->
 
 | Certification | Issuer | Status |
 | :-- | :-- | :-- |
-| Your first certification | Issuer name | ✅ Completed |
-| Your second certification | Issuer name | 🔄 In progress |
-| Your third certification | Issuer name | 📌 Planned |
+| Generative AI & Machine Learning | Issuer name | ✅ Completed |
+| Your next certification | Issuer name | 🔄 In progress |
 
 ---
 
